@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Altai Origin — Kit Partenariat Influencer 2025</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --forest:   #1A5C4A;
+  --forest-dk:#113D31;
+  --forest-lt:#226B56;
+  --amber:    #D4821A;
+  --amber-hi: #E8941E;
+  --amber-lo: #A36214;
+  --white:    #FFFFFF;
+  --off-white:#F0EDE6;
+  --muted:    rgba(255,255,255,0.65);
+  --border:   rgba(212,130,26,0.25);
+  --border-hi:rgba(212,130,26,0.55);
+  --card-bg:  rgba(0,0,0,0.18);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:15px}
+body{
+  background:var(--forest);
+  color:var(--white);
+  font-family:'Montserrat',sans-serif;
+  font-weight:400;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ── NAV ── */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 52px;height:58px;
+  background:rgba(17,61,49,0.96);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
+}
+.nav-brand{
+  display:flex;align-items:center;gap:10px;
+  text-decoration:none;
+}
+.nav-logo-icon{width:30px;height:30px}
+.nav-brand-text{
+  font-family:'Montserrat',sans-serif;
+  font-size:14px;font-weight:700;
+  letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--amber);
+}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{
+  font-size:11px;font-weight:600;
+  letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--muted);text-decoration:none;
+  transition:color .2s;
+}
+.nav-links a:hover{color:var(--amber)}
+.nav-cta{
+  background:var(--amber);
+  color:var(--white) !important;
+  padding:9px 22px !important;
+  transition:background .2s !important;
+}
+.nav-cta:hover{background:var(--amber-hi) !important}
+
+/* ── HERO ── */
+.hero{
+  min-height:100vh;
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:60px;align-items:center;
+  padding:100px 72px 80px;
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg, var(--forest-dk) 0%, var(--forest) 60%, var(--forest-lt) 100%);
+}
+.hero::before{
+  content:'';
+  position:absolute;inset:0;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 900'%3E%3Cpolygon points='0,900 160,520 300,680 500,340 680,560 820,200 1000,480 1160,120 1300,380 1440,260 1440,900' fill='rgba(0,0,0,0.12)'/%3E%3Cpolyline points='0,900 160,520 300,680 500,340 680,560 820,200 1000,480 1160,120 1300,380 1440,260' fill='none' stroke='rgba(212,130,26,0.15)' stroke-width='1.5'/%3E%3C/svg%3E") bottom/cover no-repeat;
+  pointer-events:none;
+}
+.hero-text{position:relative;z-index:1}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:10px;font-weight:700;
+  letter-spacing:0.3em;text-transform:uppercase;
+  color:var(--amber);margin-bottom:24px;
+}
+.hero-eyebrow::before{
+  content:'';display:inline-block;
+  width:28px;height:2px;background:var(--amber);
+}
+.hero h1{
+  font-family:'Montserrat',sans-serif;
+  font-size:clamp(40px,5vw,68px);
+  font-weight:900;line-height:1.05;
+  color:var(--white);margin-bottom:10px;
+  text-transform:uppercase;letter-spacing:-0.01em;
+}
+.hero h1 span{color:var(--amber)}
+.hero-tagline{
+  font-family:'Merriweather',serif;
+  font-size:16px;font-style:italic;
+  color:var(--muted);margin-bottom:40px;line-height:1.6;
+}
+.cert-chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:44px}
+.chip{
+  display:flex;align-items:center;gap:7px;
+  border:1px solid var(--border-hi);
+  background:var(--card-bg);
+  padding:7px 14px;border-radius:2px;
+  font-size:10px;font-weight:700;
+  letter-spacing:0.12em;text-transform:uppercase;
+  color:rgba(255,255,255,0.85);
+}
+.chip-dot{width:6px;height:6px;border-radius:50%;background:var(--amber)}
+.hero-btns{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.btn-amber{
+  display:inline-flex;align-items:center;gap:10px;
+  background:var(--amber);
+  color:var(--white);
+  padding:15px 36px;
+  font-size:11px;font-weight:700;
+  letter-spacing:0.18em;text-transform:uppercase;
+  text-decoration:none;border:none;cursor:pointer;
+  transition:background .2s,transform .15s;
+}
+.btn-amber:hover{background:var(--amber-hi);transform:translateY(-2px)}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:10px;
+  border:2px solid rgba(255,255,255,0.35);
+  color:var(--white);
+  padding:13px 28px;
+  font-size:11px;font-weight:600;
+  letter-spacing:0.14em;text-transform:uppercase;
+  text-decoration:none;
+  transition:border-color .2s;
+}
+.btn-outline:hover{border-color:var(--amber);color:var(--amber)}
+
+/* HERO VISUAL */
+.hero-visual{
+  position:relative;z-index:1;
+  display:flex;justify-content:center;align-items:center;
+}
+.product-fan{
+  position:relative;width:360px;height:390px;
+  display:flex;align-items:center;justify-content:center;
+}
+.fan-item{
+  position:absolute;
+  transition:transform .4s cubic-bezier(.25,.8,.25,1);
+}
+.fan-item:nth-child(1){width:195px;transform:rotate(-9deg) translate(-75px,25px);z-index:1}
+.fan-item:nth-child(2){width:215px;transform:rotate(0deg) translate(0,-8px);z-index:3}
+.fan-item:nth-child(3){width:195px;transform:rotate(9deg) translate(75px,25px);z-index:2}
+.product-fan:hover .fan-item:nth-child(1){transform:rotate(-13deg) translate(-95px,12px)}
+.product-fan:hover .fan-item:nth-child(3){transform:rotate(13deg) translate(95px,12px)}
+.orbit{
+  position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  border-radius:50%;pointer-events:none;
+  border:1px solid var(--border);
+}
+
+/* ── PRESS BAR ── */
+.press{
+  background:var(--forest-dk);
+  border-top:1px solid var(--border);
+  border-bottom:3px solid var(--amber);
+  padding:22px 72px;
+  display:flex;align-items:center;gap:48px;justify-content:center;flex-wrap:wrap;
+}
+.press-label{
+  font-size:9px;font-weight:700;
+  letter-spacing:0.28em;text-transform:uppercase;
+  color:var(--muted);
+}
+.press-certs{display:flex;gap:36px;align-items:center;flex-wrap:wrap}
+.cert-name{
+  font-family:'Montserrat',sans-serif;
+  font-size:13px;font-weight:700;
+  letter-spacing:0.1em;text-transform:uppercase;
+  color:rgba(255,255,255,0.3);
+}
+.cert-name.active{color:var(--amber);opacity:1}
+
+/* ── SECTIONS ── */
+.s{padding:96px 72px}
+.s-alt{background:var(--forest-dk)}
+.s-inner{max-width:1140px;margin:0 auto}
+.s-label{
+  font-size:9px;font-weight:700;
+  letter-spacing:0.32em;text-transform:uppercase;
+  color:var(--amber);margin-bottom:14px;
+}
+h2{
+  font-family:'Montserrat',sans-serif;
+  font-size:clamp(30px,3.8vw,50px);
+  font-weight:900;line-height:1.1;
+  color:var(--white);margin-bottom:14px;
+  text-transform:uppercase;
+}
+h2 em{color:var(--amber);font-style:normal}
+.lead{
+  font-size:15px;color:var(--muted);
+  max-width:560px;margin-bottom:56px;line-height:1.85;
+}
+.amber-rule{width:48px;height:3px;background:var(--amber);margin:18px 0 48px;border-radius:2px}
+
+/* ── STRATEGY ── */
+.strat-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+
+/* DONUT */
+.budget-center{display:flex;flex-direction:column;align-items:center;gap:28px}
+.donut-wrap{position:relative;width:210px;height:210px}
+.donut-wrap svg{width:100%;height:100%}
+.donut-inner{
+  position:absolute;inset:0;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+}
+.donut-num{
+  font-family:'Montserrat',sans-serif;
+  font-size:46px;font-weight:900;
+  color:var(--amber);line-height:1;
+}
+.donut-sub{
+  font-size:9px;font-weight:700;
+  letter-spacing:0.2em;text-transform:uppercase;
+  color:var(--muted);margin-top:2px;
+}
+.legend-rows{display:flex;flex-direction:column;gap:10px}
+.leg-row{display:flex;align-items:center;gap:10px;font-size:13px}
+.leg-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.leg-amber{background:var(--amber)}
+.leg-dark{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.2)}
+.leg-row strong{color:var(--white);font-weight:700}
+.leg-row span{color:var(--muted)}
+
+.strat-cards{display:flex;flex-direction:column;gap:16px}
+.strat-card{
+  display:flex;gap:20px;align-items:flex-start;
+  background:var(--card-bg);
+  border:1px solid var(--border);
+  border-left:3px solid var(--amber);
+  padding:22px 24px;
+}
+.sc-num{
+  font-family:'Montserrat',sans-serif;
+  font-size:38px;font-weight:900;
+  color:var(--amber);line-height:1;
+  flex-shrink:0;min-width:54px;
+}
+.sc-body h3{
+  font-size:15px;font-weight:700;
+  color:var(--white);margin-bottom:5px;
+  letter-spacing:0.05em;text-transform:uppercase;
+}
+.sc-body p{font-size:13px;color:var(--muted)}
+
+/* ── EARNINGS ── */
+.earn-grid{
+  display:grid;grid-template-columns:repeat(5,1fr);
+  gap:12px;margin-bottom:20px;
+}
+.earn-card{
+  background:var(--card-bg);
+  border:1px solid var(--border);
+  padding:24px 16px;
+  position:relative;
+  transition:border-color .2s,transform .2s;cursor:default;
+}
+.earn-card:hover{border-color:var(--amber-lo);transform:translateY(-4px)}
+.earn-card.star{border-color:var(--amber);background:rgba(212,130,26,0.1)}
+.earn-star{
+  position:absolute;top:10px;right:10px;
+  font-size:8px;font-weight:700;
+  letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--amber);
+}
+.earn-name{
+  font-size:10px;font-weight:700;
+  letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:16px;
+}
+.earn-price{font-size:13px;color:var(--muted);margin-bottom:6px}
+.earn-gain{
+  font-family:'Montserrat',sans-serif;
+  font-size:34px;font-weight:900;
+  color:var(--amber);line-height:1;
+}
+.earn-label{
+  font-size:10px;color:var(--muted);
+  margin-top:3px;letter-spacing:0.08em;text-transform:uppercase;
+}
+
+.bundle-bar{
+  border:2px solid var(--amber);
+  background:rgba(212,130,26,0.08);
+  padding:18px 28px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+.bundle-bar p{font-size:14px;color:var(--muted)}
+.bundle-bar strong{color:var(--amber);font-weight:700}
+.bundle-tag{
+  background:var(--amber);color:var(--white);
+  font-size:12px;font-weight:700;
+  padding:9px 20px;letter-spacing:0.1em;text-transform:uppercase;
+  white-space:nowrap;
+}
+
+/* ── SCIENCE STRIP ── */
+.science-strip{
+  background:var(--forest-dk);
+  border-top:3px solid var(--amber);
+  border-bottom:3px solid var(--amber);
+  padding:40px 72px;
+}
+.science-strip h3{
+  font-size:11px;font-weight:700;
+  letter-spacing:0.26em;text-transform:uppercase;
+  color:var(--amber);margin-bottom:24px;text-align:center;
+}
+.mineral-grid{
+  display:grid;grid-template-columns:repeat(5,1fr);
+  gap:16px;max-width:1000px;margin:0 auto;
+}
+.min-card{
+  background:var(--card-bg);
+  border:1px solid var(--border);
+  padding:18px 14px;text-align:center;
+}
+.min-symbol{
+  font-family:'Montserrat',sans-serif;
+  font-size:28px;font-weight:900;
+  color:var(--amber);line-height:1;margin-bottom:4px;
+}
+.min-name{font-size:10px;font-weight:600;color:var(--white);letter-spacing:0.1em;text-transform:uppercase}
+.min-func{font-size:10px;color:var(--muted);margin-top:4px}
+
+.fulvic-bar{
+  display:flex;gap:40px;justify-content:center;
+  margin-bottom:28px;flex-wrap:wrap;
+}
+.fulvic-stat{text-align:center}
+.fulvic-num{
+  font-family:'Montserrat',sans-serif;
+  font-size:52px;font-weight:900;
+  color:var(--amber);line-height:1;
+}
+.fulvic-desc{font-size:11px;font-weight:600;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-top:4px}
+
+/* ── PRODUCTS ── */
+.prod-grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:20px}
+.prod-grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.prod-card{
+  background:var(--card-bg);
+  border:1px solid var(--border);
+  padding:28px 20px;text-align:center;
+  transition:border-color .2s,transform .2s;
+}
+.prod-card:hover{border-color:var(--amber-lo);transform:translateY(-3px)}
+.prod-card.best{border-color:var(--amber)}
+.prod-badge{
+  display:inline-block;
+  font-size:8px;font-weight:700;
+  letter-spacing:0.2em;text-transform:uppercase;
+  color:var(--white);background:var(--amber);
+  padding:4px 10px;margin-bottom:12px;
+}
+.prod-img{
+  width:120px;height:120px;
+  margin:0 auto 18px;
+  background:rgba(0,0,0,0.2);
+  border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+}
+.prod-img img{width:100%;height:100%;object-fit:contain;display:block}
+.prod-series{
+  font-size:9px;font-weight:700;
+  letter-spacing:0.22em;text-transform:uppercase;
+  color:var(--amber-lo);margin-bottom:4px;
+}
+.prod-name{
+  font-family:'Montserrat',sans-serif;
+  font-size:16px;font-weight:700;
+  color:var(--white);margin-bottom:6px;
+  text-transform:uppercase;letter-spacing:0.05em;
+}
+.prod-supply{font-size:11px;color:var(--muted);margin-bottom:8px}
+.prod-price{font-size:22px;font-weight:900;color:var(--amber)}
+
+/* ── WHY ── */
+.why-layout{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.why-cards{display:flex;flex-direction:column;gap:16px}
+.why-card{
+  display:flex;gap:18px;
+  background:var(--card-bg);border:1px solid var(--border);
+  padding:22px;transition:border-color .2s;
+}
+.why-card:hover{border-color:var(--amber-lo)}
+.why-icon{
+  width:44px;height:44px;flex-shrink:0;
+  border:2px solid var(--amber);
+  display:flex;align-items:center;justify-content:center;
+  font-size:18px;background:rgba(212,130,26,0.08);
+}
+.why-card h3{
+  font-size:13px;font-weight:700;
+  letter-spacing:0.08em;text-transform:uppercase;
+  color:var(--white);margin-bottom:5px;
+}
+.why-card p{font-size:13px;color:var(--muted);line-height:1.7}
+
+.stats-panel{
+  background:var(--forest-dk);
+  border:1px solid var(--border);
+  border-top:3px solid var(--amber);
+  overflow:hidden;position:sticky;top:68px;
+}
+.stats-header{
+  background:var(--amber);padding:16px 24px;
+}
+.stats-header p{
+  font-size:9px;font-weight:700;
+  letter-spacing:0.24em;text-transform:uppercase;
+  color:rgba(255,255,255,0.7);
+}
+.stats-header h3{
+  font-family:'Montserrat',sans-serif;
+  font-size:18px;font-weight:700;
+  color:var(--white);text-transform:uppercase;letter-spacing:0.05em;
+}
+.stat-rows{padding:6px 0}
+.stat-row{padding:20px 24px;border-bottom:1px solid var(--border)}
+.stat-row:last-child{border-bottom:none}
+.stat-n{
+  font-family:'Montserrat',sans-serif;
+  font-size:50px;font-weight:900;
+  color:var(--amber);line-height:1;margin-bottom:4px;
+}
+.stat-d{font-size:13px;color:var(--muted)}
+.stat-d strong{color:var(--white)}
+
+/* ── TRACKING ── */
+.track-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.track-card{
+  background:var(--card-bg);border:1px solid var(--border);
+  padding:36px 26px;position:relative;overflow:hidden;
+}
+.track-bg-num{
+  font-family:'Montserrat',sans-serif;
+  font-size:80px;font-weight:900;
+  color:rgba(255,255,255,0.03);
+  position:absolute;top:-8px;right:12px;
+  line-height:1;user-select:none;
+}
+.track-icon{font-size:26px;margin-bottom:18px}
+.track-card h3{
+  font-size:16px;font-weight:700;
+  letter-spacing:0.06em;text-transform:uppercase;
+  color:var(--white);margin-bottom:10px;
+}
+.track-card p{font-size:13px;color:var(--muted);line-height:1.7}
+.track-card .track-amber-line{
+  width:32px;height:3px;background:var(--amber);margin-bottom:18px;
+}
+
+/* ── HOW TO USE ── */
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step-card{
+  background:var(--card-bg);border:1px solid var(--border);
+  padding:32px 24px;text-align:center;position:relative;
+}
+.step-num{
+  width:48px;height:48px;
+  border-radius:50%;background:var(--amber);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Montserrat',sans-serif;
+  font-size:20px;font-weight:900;color:var(--white);
+  margin:0 auto 20px;
+}
+.step-card h3{
+  font-size:14px;font-weight:700;
+  text-transform:uppercase;letter-spacing:0.08em;
+  color:var(--amber);margin-bottom:10px;
+}
+.step-card p{font-size:13px;color:var(--muted)}
+
+/* ── CTA ── */
+.cta-s{
+  min-height:78vh;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:96px 52px;
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg, var(--forest-dk) 0%, var(--forest) 100%);
+}
+.cta-mtn{
+  position:absolute;bottom:0;left:0;right:0;
+  height:160px;pointer-events:none;
+}
+.cta-inner{position:relative;z-index:1;max-width:720px}
+.cta-inner .s-label{text-align:center;display:block;margin-bottom:18px}
+.cta-inner h2{font-size:clamp(36px,5vw,62px);margin-bottom:10px}
+.cta-sub{
+  font-family:'Merriweather',serif;
+  font-size:18px;font-style:italic;
+  color:var(--muted);margin-bottom:52px;line-height:1.6;
+}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:44px}
+.trust-row{display:flex;gap:24px;justify-content:center;flex-wrap:wrap}
+.trust-item{
+  display:flex;align-items:center;gap:7px;
+  font-size:11px;font-weight:600;color:var(--muted);
+  letter-spacing:0.06em;text-transform:uppercase;
+}
+.trust-item::before{content:'✦';color:var(--amber);font-size:9px}
+
+/* ── FOOTER ── */
+footer{
+  background:var(--forest-dk);
+  border-top:1px solid var(--border);
+  padding:32px 72px;
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
+}
+.foot-brand{
+  font-family:'Montserrat',sans-serif;
+  font-size:14px;font-weight:700;
+  letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--amber);
+}
+.foot-note{font-size:11px;color:var(--muted)}
+
+/* ── ANIMATE ── */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .65s ease,transform .65s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal-delay-1{transition-delay:.1s}
+.reveal-delay-2{transition-delay:.2s}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .nav{padding:0 20px}
+  .nav-links{display:none}
+  .hero{grid-template-columns:1fr;padding:90px 24px 60px;text-align:center}
+  .hero-eyebrow{justify-content:center}
+  .cert-chips{justify-content:center}
+  .hero-btns{justify-content:center}
+  .hero-visual{display:none}
+  .s,.science-strip{padding-left:24px;padding-right:24px}
+  .strat-grid,.why-layout{grid-template-columns:1fr;gap:40px}
+  .earn-grid{grid-template-columns:repeat(2,1fr)}
+  .prod-grid-3,.prod-grid-4{grid-template-columns:repeat(2,1fr)}
+  .track-grid,.steps-grid{grid-template-columns:1fr}
+  .mineral-grid{grid-template-columns:repeat(3,1fr)}
+  .fulvic-bar{gap:24px}
+  .press{padding:18px 24px}
+  footer{padding:24px;flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <a class="nav-brand" href="https://altaiorigin.com" target="_blank">
+    <svg class="nav-logo-icon" viewBox="0 0 30 30" fill="none">
+      <polygon points="15,3 28,26 2,26" fill="none" stroke="#D4821A" stroke-width="1.5"/>
+      <polygon points="15,9 24,26 6,26" fill="rgba(212,130,26,0.18)"/>
+      <line x1="15" y1="3" x2="15" y2="26" stroke="#D4821A" stroke-width="0.7" opacity="0.4"/>
+    </svg>
+    <span class="nav-brand-text">Altai Origin</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#strategie">Stratégie</a>
+    <a href="#revenus">Revenus</a>
+    <a href="#produits">Produits</a>
+    <a href="#pourquoi">Performances</a>
+    <a href="#contact" class="nav-cta">Candidater →</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-text">
+    <div class="hero-eyebrow">Kit Partenariat Influenceur · 2025</div>
+    <h1>La Puissance<br>de la Nature,<br><span>La Garantie</span><br>de la Science.</h1>
+    <p class="hero-tagline">Altai Origin — Shilajit premium des montagnes Altaï.<br>Certifié Eurofins, TÜV SÜD &amp; ISO 9001.</p>
+    <div class="cert-chips">
+      <div class="chip"><span class="chip-dot"></span>Certifié Eurofins</div>
+      <div class="chip"><span class="chip-dot"></span>TÜV SÜD 2026</div>
+      <div class="chip"><span class="chip-dot"></span>Acide Fulvique 56,2% — Lot 2026</div>
+      <div class="chip"><span class="chip-dot"></span>80+ Minéraux</div>
+      <div class="chip"><span class="chip-dot"></span>ISO 9001</div>
+    </div>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-amber">Rejoindre le Programme →</a>
+      <a href="#produits" class="btn-outline">Voir les produits</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="orbit" style="width:290px;height:290px"></div>
+    <div class="orbit" style="width:400px;height:400px;opacity:.35"></div>
+    <div class="product-fan">
+      <!-- BOX 10g -->
+      <div class="fan-item">
+        <svg width="190" height="165" viewBox="0 0 190 165" xmlns="http://www.w3.org/2000/svg">
+          <rect width="190" height="165" rx="2" fill="#113D31"/>
+          <rect x="1" y="1" width="188" height="163" fill="none" stroke="#D4821A" stroke-width="0.7" opacity="0.6"/>
+          <polyline points="5,150 35,108 60,124 90,82 118,102 145,68 170,85 185,76 185,150" fill="rgba(212,130,26,0.1)" stroke="rgba(212,130,26,0.45)" stroke-width="0.8"/>
+          <text x="95" y="38" fill="#D4821A" font-family="Montserrat,Arial" font-size="8" text-anchor="middle" font-weight="700" letter-spacing="3">ALTAI GOLD</text>
+          <text x="95" y="52" fill="rgba(255,255,255,0.5)" font-family="Montserrat,Arial" font-size="7" text-anchor="middle" letter-spacing="1.5">PREMIUM SERIES</text>
+          <text x="95" y="80" fill="#FFFFFF" font-family="Montserrat,Arial" font-size="24" text-anchor="middle" font-weight="900" letter-spacing="1">SHILAJIT</text>
+          <text x="95" y="95" fill="rgba(255,255,255,0.6)" font-family="Montserrat,Arial" font-size="8" text-anchor="middle" letter-spacing="2">SOFT RESIN 10G</text>
+          <rect x="60" y="105" width="70" height="1" fill="rgba(212,130,26,0.4)"/>
+          <text x="95" y="118" fill="rgba(255,255,255,0.5)" font-family="Montserrat,Arial" font-size="6.5" text-anchor="middle" letter-spacing="1">ALTAY MOUNTAIN'S GOLDEN SHILAJIT</text>
+        </svg>
+      </div>
+      <!-- BOX 30g (centre) -->
+      <div class="fan-item">
+        <svg width="210" height="182" viewBox="0 0 210 182" xmlns="http://www.w3.org/2000/svg">
+          <rect width="210" height="182" rx="2" fill="#113D31"/>
+          <rect x="1" y="1" width="208" height="180" fill="none" stroke="#D4821A" stroke-width="1" opacity="0.75"/>
+          <polyline points="5,165 40,118 70,135 100,88 130,112 158,72 183,90 205,80 205,165" fill="rgba(212,130,26,0.1)" stroke="rgba(212,130,26,0.5)" stroke-width="0.9"/>
+          <text x="105" y="40" fill="#D4821A" font-family="Montserrat,Arial" font-size="9" text-anchor="middle" font-weight="700" letter-spacing="3">ALTAI GOLD</text>
+          <text x="105" y="55" fill="rgba(255,255,255,0.5)" font-family="Montserrat,Arial" font-size="8" text-anchor="middle" letter-spacing="1.5">PREMIUM SERIES</text>
+          <text x="105" y="88" fill="#FFFFFF" font-family="Montserrat,Arial" font-size="28" text-anchor="middle" font-weight="900" letter-spacing="1">SHILAJIT</text>
+          <text x="105" y="106" fill="rgba(255,255,255,0.6)" font-family="Montserrat,Arial" font-size="9" text-anchor="middle" letter-spacing="2">SOFT RESIN 30G</text>
+          <rect x="60" y="116" width="90" height="1" fill="rgba(212,130,26,0.4)"/>
+          <text x="105" y="130" fill="rgba(255,255,255,0.5)" font-family="Montserrat,Arial" font-size="7" text-anchor="middle" letter-spacing="1">ALTAY MOUNTAIN'S GOLDEN SHILAJIT</text>
+        </svg>
+      </div>
+      <!-- BOX 50g -->
+      <div class="fan-item">
+        <svg width="190" height="175" viewBox="0 0 190 175" xmlns="http://www.w3.org/2000/svg">
+          <rect width="190" height="175" rx="2" fill="#113D31"/>
+          <rect x="1" y="1" width="188" height="173" fill="none" stroke="#D4821A" stroke-width="0.7" opacity="0.6"/>
+          <polyline points="5,158 32,112 58,128 85,84 112,106 140,70 165,88 183,78 183,158" fill="rgba(212,130,26,0.1)" stroke="rgba(212,130,26,0.45)" stroke-width="0.8"/>
+          <text x="95" y="38" fill="#D4821A" font-family="Montserrat,Arial" font-size="8" text-anchor="middle" font-weight="700" letter-spacing="3">ALTAI GOLD</text>
+          <text x="95" y="52" fill="rgba(255,255,255,0.5)" font-family="Montserrat,Arial" font-size="7" text-anchor="middle" letter-spacing="1.5">PREMIUM SERIES</text>
+          <text x="95" y="80" fill="#FFFFFF" font-family="Montserrat,Arial" font-size="24" text-anchor="middle" font-weight="900" letter-spacing="1">SHILAJIT</text>
+          <text x="95" y="96" fill="rgba(255,255,255,0.6)" font-family="Montserrat,Arial" font-size="8" text-anchor="middle" letter-spacing="2">SOFT RESIN 50G</text>
+          <rect x="50" y="106" width="90" height="14" rx="1" fill="rgba(212,130,26,0.18)" stroke="#D4821A" stroke-width="0.6"/>
+          <text x="95" y="117" fill="#D4821A" font-family="Montserrat,Arial" font-size="7.5" text-anchor="middle" font-weight="700" letter-spacing="1">★ BEST-SELLER</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERT BAR -->
+<div class="press">
+  <span class="press-label">Certifié par</span>
+  <div class="press-certs">
+    <span class="cert-name active">Eurofins</span>
+    <span class="cert-name active">TÜV SÜD</span>
+    <span class="cert-name">ISO 9001</span>
+    <span class="cert-name">HALAL</span>
+    <span class="cert-name">HACCP</span>
+    <span class="cert-name">VEGAN</span>
+  </div>
+</div>
+
+<!-- SCIENCE STRIP -->
+<div class="science-strip reveal">
+  <h3>Composition Certifiée Eurofins — Le Standard Or</h3>
+  <div class="fulvic-bar">
+    <div class="fulvic-stat">
+      <div class="fulvic-num">56,2%</div>
+      <div class="fulvic-desc">Acide Fulvique</div>
+    </div>
+    <div class="fulvic-stat">
+      <div class="fulvic-num">6,2%</div>
+      <div class="fulvic-desc">Acide Humique</div>
+    </div>
+    <div class="fulvic-stat">
+      <div class="fulvic-num">80+</div>
+      <div class="fulvic-desc">Minéraux Essentiels</div>
+    </div>
+    <div class="fulvic-stat">
+      <div class="fulvic-num">4 877 m</div>
+      <div class="fulvic-desc">Altitude Source</div>
+    </div>
+  </div>
+  <div class="mineral-grid">
+    <div class="min-card"><div class="min-symbol">K</div><div class="min-name">Potassium</div><div class="min-func">Hydratation cellulaire</div></div>
+    <div class="min-card"><div class="min-symbol">Ca</div><div class="min-name">Calcium</div><div class="min-func">Densité osseuse</div></div>
+    <div class="min-card"><div class="min-symbol">Mg</div><div class="min-name">Magnésium</div><div class="min-func">Production d'énergie</div></div>
+    <div class="min-card"><div class="min-symbol">Fe</div><div class="min-name">Fer</div><div class="min-func">Transport d'oxygène</div></div>
+    <div class="min-card"><div class="min-symbol">Zn</div><div class="min-name">Zinc</div><div class="min-func">Immunité & hormones</div></div>
+  </div>
+</div>
+
+<!-- STRATEGY -->
+<section class="s s-alt" id="strategie">
+  <div class="s-inner">
+    <div class="reveal">
+      <div class="s-label">01 — Modèle de Collaboration</div>
+      <h2>Simple. Durable.<br><em>Orienté Performance.</em></h2>
+      <div class="amber-rule"></div>
+    </div>
+    <div class="strat-grid reveal">
+      <div class="budget-center">
+        <div class="donut-wrap">
+          <svg viewBox="0 0 100 100" style="transform:rotate(-90deg)">
+            <circle cx="50" cy="50" r="38" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="15"/>
+            <!-- 20% = 47.75 of 238.76 -->
+            <circle cx="50" cy="50" r="38" fill="none" stroke="#D4821A" stroke-width="15"
+              stroke-dasharray="47.75 191.0" stroke-linecap="butt"/>
+            <!-- 10% = 23.88, offset -47.75 -->
+            <circle cx="50" cy="50" r="38" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="15"
+              stroke-dasharray="23.88 215.12" stroke-dashoffset="-47.75" stroke-linecap="butt"/>
+          </svg>
+          <div class="donut-inner">
+            <div class="donut-num">30%</div>
+            <div class="donut-sub">Pour vous</div>
+          </div>
+        </div>
+        <div class="legend-rows">
+          <div class="leg-row"><div class="leg-dot leg-amber"></div><strong>20%</strong><span>— Votre commission directe</span></div>
+          <div class="leg-row"><div class="leg-dot leg-dark"></div><strong>10%</strong><span>— Réduction communauté</span></div>
+        </div>
+      </div>
+      <div class="strat-cards">
+        <div class="strat-card">
+          <div class="sc-num">20%</div>
+          <div class="sc-body">
+            <h3>Commission Directe</h3>
+            <p>Rémunération sur chaque vente via votre lien ou code promo exclusif. Versement transparent, sans délai opaque.</p>
+          </div>
+        </div>
+        <div class="strat-card">
+          <div class="sc-num">10%</div>
+          <div class="sc-body">
+            <h3>Code Communauté</h3>
+            <p>Avantage intégré TikTok Shop ou code dédié — levier de conversion immédiat pour votre audience.</p>
+          </div>
+        </div>
+        <div class="strat-card">
+          <div class="sc-num" style="font-size:26px;padding-top:6px">Pro</div>
+          <div class="sc-body">
+            <h3>Dashboard Shopify</h3>
+            <p>Espace membre dédié. Ventes + commissions visibles en temps réel. Zéro surprise, totale autonomie.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EARNINGS -->
+<section class="s" id="revenus">
+  <div class="s-inner">
+    <div class="reveal">
+      <div class="s-label">02 — Vos Revenus</div>
+      <h2>Commission à <em>20%</em><br>par vente.</h2>
+      <p class="lead">Chaque produit vendu vous rapporte directement. Détail par gamme, en toute transparence.</p>
+    </div>
+    <div class="earn-grid reveal">
+      <div class="earn-card">
+        <div class="earn-name">Tablet 30</div>
+        <div class="earn-price">Prix : 19,90 € · TikTok: 19,90 €</div>
+        <div class="earn-gain">3,98€</div>
+        <div class="earn-label">par vente (20%)</div>
+      </div>
+      <div class="earn-card">
+        <div class="earn-name">Tablet 60</div>
+        <div class="earn-price">Prix : 29,90 € · TikTok: 29,90 €</div>
+        <div class="earn-gain">5,98€</div>
+        <div class="earn-label">par vente (20%)</div>
+      </div>
+      <div class="earn-card">
+        <div class="earn-name">Soft Resin 10g</div>
+        <div class="earn-price">Prix : 24,90 € · TikTok: 24,90 €</div>
+        <div class="earn-gain">4,98€</div>
+        <div class="earn-label">par vente (20%)</div>
+      </div>
+      <div class="earn-card">
+        <div class="earn-name">Soft Resin 30g</div>
+        <div class="earn-price">Prix : 45,00 € · TikTok: 45,00 €</div>
+        <div class="earn-gain">9,00€</div>
+        <div class="earn-label">par vente (20%)</div>
+      </div>
+      <div class="earn-card star">
+        <div class="earn-star">★ Best-Seller</div>
+        <div class="earn-name">Soft Resin 50g</div>
+        <div class="earn-price">Prix : 59,90 € · TikTok: 59,90 €</div>
+        <div class="earn-gain">11,98€</div>
+        <div class="earn-label">par vente (20%)</div>
+      </div>
+    </div>
+    <div class="bundle-bar reveal">
+      <p>🔥 <strong>Bundle 50g × 3 unités</strong> — <strong>30,09 €</strong> de commission · <strong>Bundle 30g × 3 unités</strong> — <strong>22,95 €</strong> de commission</p>
+      <div class="bundle-tag">Jusqu'à +30 € / commande</div>
+    </div>
+
+    <!-- BUNDLE TABLE -->
+    <div class="reveal" style="margin-top:32px">
+      <p style="font-size:10px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--amber);margin-bottom:16px">Détail Bundles — Commission 20%</p>
+      <div style="overflow-x:auto">
+        <table style="width:100%;border-collapse:collapse;font-size:13px">
+          <thead>
+            <tr style="border-bottom:2px solid var(--amber)">
+              <th style="padding:10px 14px;text-align:left;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);font-weight:600">Produit</th>
+              <th style="padding:10px 14px;text-align:right;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);font-weight:600">Prix TikTok</th>
+              <th style="padding:10px 14px;text-align:right;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);font-weight:600">Remise</th>
+              <th style="padding:10px 14px;text-align:right;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);font-weight:600">Gain Site Web (20%)</th>
+              <th style="padding:10px 14px;text-align:right;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--amber);font-weight:700">Gain TikTok (20%)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border)">
+              <td style="padding:12px 14px;color:var(--muted);font-weight:600">50g — 1 unité</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">59,90 €</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">-5,99 € (10%)</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">10,78 €</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--amber);font-weight:700">11,98 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border)">
+              <td style="padding:12px 14px;color:var(--muted);font-weight:600">50g — 2 unités</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">106,00 €</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">-10% inclus</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">21,20 €</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--amber);font-weight:700">21,20 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);background:rgba(212,130,26,0.07)">
+              <td style="padding:12px 14px;color:var(--white);font-weight:700">50g — 3 unités ⭐</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">150,45 €</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">-15% inclus</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">30,09 €</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--amber);font-weight:700;font-size:17px">30,09 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border)">
+              <td style="padding:12px 14px;color:var(--muted);font-weight:600">30g — 1 unité</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">45,00 €</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">-4,50 € (10%)</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">8,10 €</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--amber);font-weight:700">9,00 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border)">
+              <td style="padding:12px 14px;color:var(--muted);font-weight:600">30g — 2 unités</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">81,00 €</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">-10% inclus</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">16,20 €</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--amber);font-weight:700">16,20 €</td>
+            </tr>
+            <tr style="background:rgba(212,130,26,0.07)">
+              <td style="padding:12px 14px;color:var(--white);font-weight:700">30g — 3 unités ⭐</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">114,75 €</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">-15% inclus</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--muted)">22,95 €</td>
+              <td style="padding:12px 14px;text-align:right;color:var(--amber);font-weight:700;font-size:17px">22,95 €</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="s s-alt" id="produits">
+  <div class="s-inner">
+    <div class="reveal">
+      <div class="s-label">03 — Nos Produits</div>
+      <h2>Deux gammes.<br><em>Un seul standard : L'Or.</em></h2>
+      <p class="lead">Shilajit certifié Eurofins & TÜV SÜD. Origine traçable, composition publique. Facile à recommander, authentique à partager.</p>
+    </div>
+    <div class="prod-grid-3 reveal">
+      <div class="prod-card best">
+        <div class="prod-badge">★ Best-Seller</div>
+        <div class="prod-img">
+          <svg width="110" height="110" viewBox="0 0 110 110">
+            <rect width="110" height="95" fill="#113D31"/>
+            <rect x="1" y="1" width="108" height="93" fill="none" stroke="#D4821A" stroke-width="0.8" opacity="0.7"/>
+            <polyline points="5,88 25,62 42,72 60,48 76,62 92,40 105,50 105,88" fill="rgba(212,130,26,0.1)" stroke="rgba(212,130,26,0.5)" stroke-width="0.7"/>
+            <text x="55" y="28" fill="#D4821A" font-family="Montserrat,Arial" font-size="7" text-anchor="middle" font-weight="700" letter-spacing="2">ALTAI GOLD</text>
+            <text x="55" y="42" fill="#fff" font-family="Montserrat,Arial" font-size="15" text-anchor="middle" font-weight="900">SHILAJIT</text>
+            <text x="55" y="54" fill="rgba(255,255,255,0.6)" font-family="Montserrat,Arial" font-size="6" text-anchor="middle" letter-spacing="1.5">SOFT RESIN 50G</text>
+          </svg>
+        </div>
+        <div class="prod-series">Altai Gold — Premium Series</div>
+        <div class="prod-name">Soft Resin 50g</div>
+        <div class="prod-supply">100 jours de supply</div>
+        <div class="prod-price">59,90 €</div>
+      </div>
+      <div class="prod-card">
+        <div class="prod-img">
+          <svg width="110" height="110" viewBox="0 0 110 110">
+            <rect width="110" height="95" fill="#113D31"/>
+            <rect x="1" y="1" width="108" height="93" fill="none" stroke="#D4821A" stroke-width="0.8" opacity="0.5"/>
+            <polyline points="5,88 25,62 42,72 60,48 76,62 92,40 105,50 105,88" fill="rgba(212,130,26,0.1)" stroke="rgba(212,130,26,0.4)" stroke-width="0.7"/>
+            <text x="55" y="28" fill="#D4821A" font-family="Montserrat,Arial" font-size="7" text-anchor="middle" font-weight="700" letter-spacing="2">ALTAI GOLD</text>
+            <text x="55" y="42" fill="#fff" font-family="Montserrat,Arial" font-size="15" text-anchor="middle" font-weight="900">SHILAJIT</text>
+            <text x="55" y="54" fill="rgba(255,255,255,0.6)" font-family="Montserrat,Arial" font-size="6" text-anchor="middle" letter-spacing="1.5">SOFT RESIN 30G</text>
+          </svg>
+        </div>
+        <div class="prod-series">Altai Gold — Premium Series</div>
+        <div class="prod-name">Soft Resin 30g</div>
+        <div class="prod-supply">60 jours de supply</div>
+        <div class="prod-price">45,00 €</div>
+      </div>
+      <div class="prod-card">
+        <div class="prod-img">
+          <svg width="110" height="110" viewBox="0 0 110 110">
+            <rect width="110" height="95" fill="#113D31"/>
+            <rect x="1" y="1" width="108" height="93" fill="none" stroke="#D4821A" stroke-width="0.8" opacity="0.5"/>
+            <polyline points="5,88 25,62 42,72 60,48 76,62 92,40 105,50 105,88" fill="rgba(212,130,26,0.1)" stroke="rgba(212,130,26,0.4)" stroke-width="0.7"/>
+            <text x="55" y="28" fill="#D4821A" font-family="Montserrat,Arial" font-size="7" text-anchor="middle" font-weight="700" letter-spacing="2">ALTAI GOLD</text>
+            <text x="55" y="42" fill="#fff" font-family="Montserrat,Arial" font-size="15" text-anchor="middle" font-weight="900">SHILAJIT</text>
+            <text x="55" y="54" fill="rgba(255,255,255,0.6)" font-family="Montserrat,Arial" font-size="6" text-anchor="middle" letter-spacing="1.5">SOFT RESIN 10G</text>
+          </svg>
+        </div>
+        <div class="prod-series">Altai Gold — Premium Series</div>
+        <div class="prod-name">Soft Resin 10g</div>
+        <div class="prod-supply">20 jours de supply</div>
+        <div class="prod-price">24,90 €</div>
+      </div>
+    </div>
+    <div class="prod-grid-4 reveal" style="margin-top:20px">
+      <div class="prod-card">
+        <div class="prod-img">
+          <svg width="100" height="100" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="44" fill="#113D31" stroke="#D4821A" stroke-width="0.7" opacity="0.6"/>
+            <text x="50" y="42" fill="#D4821A" font-family="Montserrat,Arial" font-size="7" text-anchor="middle" font-weight="700">NATURAL BALANCE</text>
+            <text x="50" y="56" fill="#fff" font-family="Montserrat,Arial" font-size="14" text-anchor="middle" font-weight="900">SHILAJIT</text>
+            <text x="50" y="68" fill="rgba(255,255,255,0.6)" font-family="Montserrat,Arial" font-size="6.5" text-anchor="middle">30g — Soft Resin</text>
+          </svg>
+        </div>
+        <div class="prod-series">Natural Balance</div>
+        <div class="prod-name">Shilajit 30g</div>
+        <div class="prod-supply">60 jours de supply</div>
+        <div class="prod-price">45,00 €</div>
+      </div>
+      <div class="prod-card">
+        <div class="prod-img">
+          <svg width="100" height="100" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="44" fill="#113D31" stroke="#D4821A" stroke-width="0.7" opacity="0.6"/>
+            <text x="50" y="42" fill="#D4821A" font-family="Montserrat,Arial" font-size="7" text-anchor="middle" font-weight="700">NATURAL BALANCE</text>
+            <text x="50" y="56" fill="#fff" font-family="Montserrat,Arial" font-size="14" text-anchor="middle" font-weight="900">SHILAJIT</text>
+            <text x="50" y="68" fill="rgba(255,255,255,0.6)" font-family="Montserrat,Arial" font-size="6.5" text-anchor="middle">10g — Soft Resin</text>
+          </svg>
+        </div>
+        <div class="prod-series">Natural Balance</div>
+        <div class="prod-name">Shilajit 10g</div>
+        <div class="prod-supply">20 jours de supply</div>
+        <div class="prod-price">24,90 €</div>
+      </div>
+      <div class="prod-card">
+        <div class="prod-img">
+          <svg width="100" height="100" viewBox="0 0 100 100">
+            <rect x="8" y="5" width="84" height="92" rx="1" fill="#113D31" stroke="#D4821A" stroke-width="0.7" opacity="0.6"/>
+            <text x="50" y="34" fill="#D4821A" font-family="Montserrat,Arial" font-size="7" text-anchor="middle" font-weight="700" letter-spacing="2">ALTAI GOLD</text>
+            <text x="50" y="50" fill="#fff" font-family="Montserrat,Arial" font-size="13" text-anchor="middle" font-weight="900">SHILAJIT</text>
+            <text x="50" y="63" fill="rgba(255,255,255,0.6)" font-family="Montserrat,Arial" font-size="6.5" text-anchor="middle">60 TABLETS</text>
+            <text x="50" y="75" fill="rgba(255,255,255,0.4)" font-family="Montserrat,Arial" font-size="6" text-anchor="middle">30-DAY SUPPLY</text>
+          </svg>
+        </div>
+        <div class="prod-series">Altai Gold</div>
+        <div class="prod-name">Tablet 60</div>
+        <div class="prod-supply">30 jours de supply</div>
+        <div class="prod-price">29,90 €</div>
+      </div>
+      <div class="prod-card">
+        <div class="prod-img">
+          <svg width="100" height="100" viewBox="0 0 100 100">
+            <rect x="8" y="5" width="84" height="92" rx="1" fill="#113D31" stroke="#D4821A" stroke-width="0.7" opacity="0.6"/>
+            <text x="50" y="30" fill="#D4821A" font-family="Montserrat,Arial" font-size="7" text-anchor="middle" font-weight="700" letter-spacing="2">ALTAI GOLD</text>
+            <text x="50" y="46" fill="#fff" font-family="Montserrat,Arial" font-size="12" text-anchor="middle" font-weight="900">SHILAJIT</text>
+            <text x="50" y="60" fill="rgba(255,255,255,0.6)" font-family="Montserrat,Arial" font-size="6.5" text-anchor="middle">30 TABLETS</text>
+            <rect x="20" y="66" width="60" height="12" rx="1" fill="rgba(212,130,26,0.2)" stroke="#D4821A" stroke-width="0.5"/>
+            <text x="50" y="76" fill="#D4821A" font-family="Montserrat,Arial" font-size="7" text-anchor="middle" font-weight="700">POTENCY+</text>
+          </svg>
+        </div>
+        <div class="prod-series">Altai Gold</div>
+        <div class="prod-name">Potency+ 30</div>
+        <div class="prod-supply">15 jours de supply</div>
+        <div class="prod-price">19,90 €</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO USE -->
+<section class="s" id="usage">
+  <div class="s-inner">
+    <div class="reveal">
+      <div class="s-label">04 — Easy Integration</div>
+      <h2>Your Daily<br><em>Shilajit Routine.</em></h2>
+      <p class="lead">Un rituel simple, une efficacité maximale. Idéal pour créer du contenu authentique et convaincant.</p>
+    </div>
+    <div class="steps-grid reveal">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h3>Mesurer</h3>
+        <p>Utilisez la cuillère incluse pour prendre une portion de résine douce de la taille d'un pois (ou 2 comprimés).</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h3>Dissoudre</h3>
+        <p>Ajoutez le Shilajit dans de l'eau chaude, du thé ou un smoothie (pas bouillant). Remuez doucement jusqu'à dissolution complète.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h3>Consommer</h3>
+        <p>Buvez immédiatement, de préférence le matin à jeun, pour maximiser l'absorption des 80+ minéraux essentiels.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="s s-alt" id="pourquoi">
+  <div class="s-inner">
+    <div class="reveal">
+      <div class="s-label">05 — Pourquoi Altai Origin</div>
+      <h2>Des chiffres réels.<br><em>Un produit qui se vend.</em></h2>
+      <div class="amber-rule"></div>
+    </div>
+    <div class="why-layout reveal">
+      <div class="why-cards">
+        <div class="why-card">
+          <div class="why-icon">🏆</div>
+          <div>
+            <h3>Gold Standard Certifié</h3>
+            <p>Analysé par Eurofins & TÜV SÜD. Fulvic Acid <strong style="color:var(--amber)">56.2%</strong> · Humique 6.2% — Lot 20250011SERII (09.06.2026). Zéro métaux lourds.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">📈</div>
+          <div>
+            <h3>Performance Prouvée</h3>
+            <p>Nos partenaires actifs atteignent en moyenne 100 ventes/mois, générant 500 €+ de revenus mensuels.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🎁</div>
+          <div>
+            <h3>Produit Offert</h3>
+            <p>À validation, nous vous envoyons un produit pour vos tests personnels et la création de contenu authentique.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🛍</div>
+          <div>
+            <h3>TikTok Shop Intégré</h3>
+            <p>Boutique TikTok Shop active. Commissions incluses dans chaque transaction via vos vidéos et lives.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">⚗️</div>
+          <div>
+            <h3>Adaptogène Puissant</h3>
+            <p>Énergie, endurance, récupération, équilibre hormonal — bénéfices scientifiquement documentés, faciles à communiquer.</p>
+          </div>
+        </div>
+      </div>
+      <div class="stats-panel">
+        <div class="stats-header">
+          <p>Performance partenaires</p>
+          <h3>Résultats Moyens Constatés</h3>
+        </div>
+        <div class="stat-rows">
+          <div class="stat-row">
+            <div class="stat-n">100</div>
+            <div class="stat-d">Ventes <strong>par mois</strong><br>en moyenne chez nos partenaires actifs</div>
+          </div>
+          <div class="stat-row">
+            <div class="stat-n">500€+</div>
+            <div class="stat-d">Revenu mensuel <strong>moyen</strong><br>généré par vos recommandations</div>
+          </div>
+          <div class="stat-row">
+            <div class="stat-n">56.2%</div>
+            <div class="stat-d">Acide fulvique <strong>certifié Eurofins</strong><br>Lot 20250011SERII · 09.06.2026</div>
+          </div>
+          <div class="stat-row">
+            <div class="stat-n">45j</div>
+            <div class="stat-d">Délai livraison <strong>Private Label</strong><br>après approbation finale (BAT)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRACKING -->
+<section class="s" id="suivi">
+  <div class="s-inner">
+    <div class="reveal">
+      <div class="s-label">06 — Suivi & Transparence</div>
+      <h2>Zéro Surprise.<br><em>Totale Autonomie.</em></h2>
+      <div class="amber-rule"></div>
+    </div>
+    <div class="track-grid reveal">
+      <div class="track-card">
+        <div class="track-bg-num">I</div>
+        <div class="track-amber-line"></div>
+        <div class="track-icon">🔗</div>
+        <h3>Tout Centralisé</h3>
+        <p>Site officiel + TikTok Shop — toutes vos ventes remontent dans un seul tableau de bord. Un canal, une vision claire.</p>
+      </div>
+      <div class="track-card">
+        <div class="track-bg-num">II</div>
+        <div class="track-amber-line"></div>
+        <div class="track-icon">📊</div>
+        <h3>Dashboard Pro Shopify</h3>
+        <p>Accès à votre espace membre dédié. Consultez ventes, commissions et performances à tout moment, où que vous soyez.</p>
+      </div>
+      <div class="track-card">
+        <div class="track-bg-num">III</div>
+        <div class="track-amber-line"></div>
+        <div class="track-icon">⚡</div>
+        <h3>Temps Réel</h3>
+        <p>Chaque vente comptabilisée instantanément. Commission calculée automatiquement. Paiement sans ambiguïté.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-s" id="contact">
+  <svg class="cta-mtn" viewBox="0 0 1440 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet">
+    <polygon points="0,160 120,60 240,115 380,25 530,90 650,15 800,80 940,8 1080,55 1200,22 1320,65 1440,18 1440,160" fill="rgba(0,0,0,0.2)"/>
+    <polyline points="0,160 120,60 240,115 380,25 530,90 650,15 800,80 940,8 1080,55 1200,22 1320,65 1440,18" fill="none" stroke="rgba(212,130,26,0.3)" stroke-width="1.5"/>
+  </svg>
+  <div class="cta-inner reveal">
+    <div class="s-label">Rejoindre l'Aventure</div>
+    <h2>Altai Origin is Ready<br>to Become <em>Your Partner.</em></h2>
+    <p class="cta-sub">La nature a créé le Shilajit des montagnes Altaï.<br>Vous, vous allez le faire rayonner à votre communauté.</p>
+    <div class="cta-btns">
+      <a href="mailto:partenariat@altaiorigin.com" class="btn-amber">✉ Candidater Maintenant</a>
+      <a href="https://altaiorigin.com" target="_blank" class="btn-outline">Visiter altaiorigin.com</a>
+    </div>
+    <div class="trust-row">
+      <div class="trust-item">Produit offert à la validation</div>
+      <div class="trust-item">20% commission dès la 1ère vente</div>
+      <div class="trust-item">Eurofins & TÜV SÜD</div>
+      <div class="trust-item">Suivi temps réel</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-brand">Altai Origin</div>
+  <div class="foot-note">Altay Mountain's Golden Shilajit — The Power of Nature, The Assurance of Science.</div>
+  <div class="foot-note" style="color:var(--amber)">🇩🇪 Tested in Germany</div>
+</footer>
+
+<script>
+const els = document.querySelectorAll('.reveal');
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); });
+},{threshold:0.08});
+els.forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
